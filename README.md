@@ -73,85 +73,85 @@ The global tax compliance and management software market is valued at approximat
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation tool used to automate monthly tax ledger reconciliation, invoice collection, and deadline reminders.
 
-- **[Odoo (Accounting Localization & Electronic Tax Filing)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Accounting Localization & Electronic Tax Filing)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP supporting country-specific tax return reports, SAF-T exports, PEPPOL e-invoicing, and direct tax authority integrations.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Self-hosted BI platform for building tax liability dashboards, nexus threshold monitors, and pre-filing variance checks.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with OCR and tagging for archiving tax receipts, 1099/W-2/GST forms, and filed return acknowledgments.
 
-- **[ERPNext (Frappe Statutory Tax & GST/VAT Engine)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Statutory Tax & GST/VAT Engine)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP featuring automated tax ledgers, localized GST/VAT return reports (such as GSTR-1/GSTR-3B and EU VAT), and e-invoicing integrations.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted personal and small-business finance manager supporting double-entry bookkeeping, tax category tagging, and CSV/JSON exports for annual tax prep.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Self-hosted digital signature platform for tax authorization forms, W-9/W-8BEN vendor onboarding, and accountant sign-offs.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing and expense-tracking suite with multi-tax-rate support, tax summary reports, and client portal compliance.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software supporting automated tax summaries, income/expense ledgers, and exportable tax filing reports.
 
-- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Open-source invoicing app for freelancers and small businesses with configurable tax types, tax summary reports, and PDF/API exports.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   All-in-one open-source ERP generating periodic VAT/sales tax declarations, SAF-T accounting audit files, and multi-country fiscal reports.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Dataflow automation platform for building auditable ETL pipelines that aggregate multi-ERP transaction logs into statutory SAF-T or XML tax files.
 
-- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Programmatic plain-text double-entry accounting system widely used by developers and accountants to script custom tax loss harvesting, capital gains, and return schedules.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payment platform with plugin architecture for real-time tax calculation (Avalara, TaxJar) and invoice tax line items.
 
-- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Fast, cross-platform plain-text accounting tool enabling automated scriptable tax year rollups, audit trails, and CSV/JSON exports for tax filing.
 
-- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
   Established open-source accounting software supporting US Income Tax (TXF) export formats, scheduled tax reports, and double-entry liability tracking.
 
-- **[Camunda Platform (Zeebe)](https://github.com/camunda/camunda)** [![GitHub stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+- **[Camunda Platform (Zeebe)](https://github.com/camunda/camunda)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
   Process orchestration engine for automating multi-step enterprise tax close calendars, review sign-offs, and compliance workflows.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Modern open-source double-entry accounting platform generating real-time tax liability reports, general ledgers, and period-end financial statements.
 
-- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   PostgreSQL-backed open-source ERP and double-entry accounting system built for strict auditability, multi-currency tax tracking, and statutory tax reports.
 
-- **[FacturaScripts](https://github.com/NeoRazorX/facturascripts)** [![GitHub stars](https://img.shields.io/github/stars/NeoRazorX/facturascripts?style=social&color=white)](https://github.com/NeoRazorX/facturascripts/stargazers)  
+- **[FacturaScripts](https://github.com/NeoRazorX/facturascripts)** [![GitHub_Stars](https://img.shields.io/github/stars/NeoRazorX/facturascripts?style=social&color=white)](https://github.com/NeoRazorX/facturascripts/stargazers)  
   Open-source ERP and accounting software featuring automated VAT/tax summaries, TicketBAI/Verifactu compliance modules, and tax return exports.
 
-- **[Mustangproject](https://github.com/ZUGFeRD/mustangproject)** [![GitHub stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
+- **[Mustangproject](https://github.com/ZUGFeRD/mustangproject)** [![GitHub_Stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
   Open-source Java library and CLI tool for generating, reading, and validating ZUGFeRD and Factur-X electronic invoices required for European tax compliance.
 
-- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
+- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   Open-source US federal individual income and payroll tax microsimulation model maintained by the Policy Simulation Library community.
 
-- **[Invopop (GOBL - Go Business Language)](https://github.com/invopop/gobl)** [![GitHub stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
+- **[Invopop (GOBL - Go Business Language)](https://github.com/invopop/gobl)** [![GitHub_Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
   Open-source structured document and tax schema designed to standardize global e-invoicing, tax calculations, and regulatory reporting formats.
 
-- **[India Compliance (Frappe / ERPNext)](https://github.com/resilient-tech/india-compliance)** [![GitHub stars](https://img.shields.io/github/stars/resilient-tech/india-compliance?style=social&color=white)](https://github.com/resilient-tech/india-compliance/stargazers)  
+- **[India Compliance (Frappe / ERPNext)](https://github.com/resilient-tech/india-compliance)** [![GitHub_Stars](https://img.shields.io/github/stars/resilient-tech/india-compliance?style=social&color=white)](https://github.com/resilient-tech/india-compliance/stargazers)  
   Dedicated open-source tax compliance app for ERPNext automating Indian GST e-Invoicing (IRN), e-Waybills, GSTR-1/2A/2B reconciliation, and filing-ready returns.
 
-- **[OpenFisca](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   Open-source legislation-as-code engine allowing governments and developers to model national tax codes and social benefit calculations programmatically.
 
-- **[OpenPEPPOL / e-Invoicing Phase4 (`ph-oton` / `phase4`)](https://github.com/phax/phase4)** [![GitHub stars](https://img.shields.io/github/stars/phax/phase4?style=social&color=white)](https://github.com/phax/phase4/stargazers)  
+- **[OpenPEPPOL / e-Invoicing Phase4 (`ph-oton` / `phase4`)](https://github.com/phax/phase4)** [![GitHub_Stars](https://img.shields.io/github/stars/phax/phase4?style=social&color=white)](https://github.com/phax/phase4/stargazers)  
   Open-source Java library implementing the PEPPOL AS4 messaging protocol used for compliant B2G/B2B electronic invoice transmission and tax clearance.
 
-- **[PolicyEngine (PolicyEngine US)](https://github.com/PolicyEngine/policyengine-us)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers)  
+- **[PolicyEngine (PolicyEngine US)](https://github.com/PolicyEngine/policyengine-us)** [![GitHub_Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers)  
   Open-source microsimulation engine accurately modeling federal, state, and local tax and benefit rules in Python for tax calculation and policy analysis.
 
 **Frameworks for building custom systems**: Combine **ERPNext (with India Compliance)** or **Odoo** (statutory tax ledgers & localization), **Invopop GOBL + phase4** (structured e-invoicing & PEPPOL transmission), **PolicyEngine** (legislation-as-code tax modeling), and **Paperless-ngx + n8n** (receipt OCR archiving & filing deadline automation) for a complete open-source Tax Filing Automation stack.
